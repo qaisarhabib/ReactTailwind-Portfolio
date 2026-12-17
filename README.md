@@ -3,7 +3,7 @@
 This is a personal portfolio website built with **React, Tailwind CSS, and TypeScript**.  
 It showcases my background, skills, work experience, and featured projects as a MERN Stack Developer.
 
-<img width="1347" height="838" alt="Screenshot 2025-08-28 at 2 52 52 pm" src="https://github.com/user-attachments/assets/51f2e55f-4edb-431b-b62a-5e38bd3f0fc4" />
+<img width="1298" height="931" alt="image" src="https://github.com/user-attachments/assets/4cafe269-10ac-4440-8445-f8c0ee83d223" />
 
 ## 🚀 Features
 
